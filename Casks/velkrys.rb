@@ -1,6 +1,6 @@
 cask "velkrys" do
-  version "0.1.4"
-  sha256 "f285f8097f93311409f957b752e347ff51e519d61c7f5e60bff57ec84be23653"
+  version "0.1.5"
+  sha256 "871a347aeda1bd963362ad8a8a549e0689f166575d5cc32b5b4e14c4dbcc527a"
 
   url "https://github.com/joyahmed/velkrys/releases/download/v#{version}/Velkrys_#{version}_universal.dmg"
   name "Velkrys"
